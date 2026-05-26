@@ -1,6 +1,6 @@
 {
   "country": "us",
-  "appFolders": [],
-  "testFolders": [],
-  "bcptTestFolders": []
+  "appFolders": ["D365VP-Tools"],
+  "testFolders": ["D365VP-Tools.Test"],
+  "bcptTestFolders": ["D365CP-Tools.PerformanceTest"]
 }
